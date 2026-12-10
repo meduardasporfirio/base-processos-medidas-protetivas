@@ -1,0 +1,108 @@
+q;secao;rotulo;tipo;secao_repetivel;pares;acuracia;ic95_inf;ic95_sup;kappa_cohen;exact_match;f1_micro;mae;rmse;pearson_r;r2;sensibilidade;especificidade;predicoes_nulas;gold_ausente;erros_de_parse
+1;"Perguntas para estruturar o questionário";"O processo está no escopo?";boolean;False;62;0.726;0.615;0.837;0.193;;;;;;;1.000;0.150;0;98;0
+2;"Perguntas para estruturar o questionário";"Peça inaugural do processo";categorical;False;41;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;<5;119;0
+4;"Identificação do fato";"Duração da violência descrita";multichoice;False;41;0.902;0.842;0.963;;0.805;0.947;;;;;;;0;119;0
+5;"Identificação do fato";"Data da ocorrência/do fato";date;False;41;0.927;0.847;1.000;0.925;;;;;;;;;0;119;0
+6;"Identificação do fato";"País do local da ocorrência";categorical;False;55;1.000;1.000;1.000;;;;;;;;;;0;105;0
+8;"Identificação do fato";"ESTADO (ou equivalente)";categorical;False;55;1.000;1.000;1.000;;;;;;;;;;0;105;0
+10;"Identificação do fato";"CEP";numeric;False;41;;13450242.062;27769750.426;;;;16983293.171;30231605.351;-0.116;-0.671;;;0;119;0
+14;"Identificação do fato";"Tipo de local";categorical;False;39;0.897;0.802;0.993;0.800;;;;;;;;;10;121;0
+16;"Identificação do fato";"Data em que o BO foi iniciado";date;False;39;0.974;0.925;1.000;0.974;;;;;;;;;9;121;0
+19;"Informações do BO";"Delegacia que a vítima procurou para lavrar o BO";categorical;False;38;0.921;0.835;1.000;0.870;;;;;;;;;9;122;0
+21;"Informações do BO";"Modalidade de registro do BO";categorical;False;38;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;10;122;0
+22;"Informações do BO";"A vítima compareceu pessoalmente ao plantão para realizar o BO?";boolean;False;38;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;10;122;0
+23;"Informações do BO";"A vítima compareceu acompanhada de advogado?";boolean;False;31;1.000;1.000;1.000;;;;;;;;;;42;129;0
+24;"Informações do BO";"O autor da violência compareceu ao plantão durante a lavratura do BO?";boolean;False;38;0.921;0.835;1.000;0.727;;;;;;;;;10;122;0
+25;"Informações do BO";"O autor da violência compareceu acompanhado de advogado?";boolean;False;5;1.000;1.000;1.000;;;;;;;;;;143;154;0
+27;"Informações do BO";"Consta relatório de avaliação de risco junto ao pedido?";categorical;False;39;0.821;0.700;0.941;0.628;;;;;;;0.857;0.800;0;121;0
+28;"Informações do BO";"MPUs solicitadas";multichoice;False;40;0.846;0.769;0.924;;0.625;0.908;;;;;;;0;120;0
+30;"Perfil sociodemográfico da vítima";"Idade da vítima (anos completos)";numeric;True;28;;33.244;42.184;;;;0.071;0.378;1.000;0.999;;;0;132;0
+31;"Perfil sociodemográfico da vítima";"Faixa etária da vítima";categorical;True;29;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;131;0
+32;"Perfil sociodemográfico da vítima";"Nacionalidade da vítima";categorical;True;50;0.900;0.817;0.983;0.269;;;;;;;;;0;110;0
+34;"Perfil sociodemográfico da vítima";"Raça/cor/etnia da vítima";categorical;True;28;1.000;1.000;1.000;1.000;;;;;;;;;0;132;0
+35;"Perfil sociodemográfico da vítima";"Situação de moradia da vítima";multichoice;True;25;0.833;0.698;0.969;;0.800;0.836;;;;;;;0;135;0
+41;"Perfil sociodemográfico da vítima";"Escolaridade da vítima";categorical;True;27;1.000;1.000;1.000;1.000;;;;;;;;;0;133;0
+43;"Perfil sociodemográfico da vítima";"A vítima recebe algum auxílio ou benefício social?";categorical;True;27;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;133;0
+44;"Perfil sociodemográfico da vítima";"Orientação sexual da vítima";categorical;True;30;0.967;0.902;1.000;0.000;;;;;;;0.000;1.000;0;130;0
+45;"Perfil sociodemográfico da vítima";"Expressão de gênero da vítima";categorical;True;30;1.000;1.000;1.000;;;;;;;;;;0;130;0
+46;"Perfil sociodemográfico da vítima";"Há menção de que a parte é pessoa trans?";categorical;True;30;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;130;0
+47;"Perfil sociodemográfico da vítima";"A vítima possui alguma deficiência ou é portadora de doenças degenerativas que acarretam condição limitante ou de vulnerabilidade física ou mental?";multichoice;True;21;0.905;0.779;1.000;;0.905;0.905;;;;;;;0;139;0
+48;"Perfil sociodemográfico da vítima";"A vítima possui outro tipo de doença diagnosticada?";multichoice;True;26;0.808;0.656;0.959;;0.808;0.808;;;;;;;0;134;0
+51;"Perfil sociodemográfico da vítima";"A vítima realiza acompanhamento em saúde mental?";multichoice;True;29;0.966;0.899;1.000;;0.966;0.966;;;;;;;0;131;0
+52;"Perfil sociodemográfico do autor";"Idade do autor da violência (anos completos)";numeric;True;30;;-35.257;2103.457;;;;332.367;1820.447;0.801;0.629;;;0;130;0
+53;"Perfil sociodemográfico do autor";"Faixa etária do autor da violência";categorical;True;33;0.970;0.911;1.000;0.876;;;;;;;;;0;127;0
+54;"Perfil sociodemográfico do autor";"Nacionalidade do autor da violência";categorical;True;55;0.836;0.739;0.934;0.164;;;;;;;;;0;105;0
+56;"Perfil sociodemográfico do autor";"Raça/cor/etnia do autor da violência";categorical;True;28;0.929;0.833;1.000;0.886;;;;;;;;;0;132;0
+57;"Perfil sociodemográfico do autor";"Situação de moradia do autor";multichoice;True;27;0.889;0.770;1.000;;0.889;0.889;;;;;;;0;133;0
+61;"Perfil sociodemográfico do autor";"Escolaridade do autor da violência";categorical;True;28;0.929;0.833;1.000;0.897;;;;;;;;;0;132;0
+62;"Perfil sociodemográfico do autor";"Orientação sexual do autor da violência";categorical;True;35;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;125;0
+63;"Perfil sociodemográfico do autor";"Expressão de gênero do autor da violência";categorical;True;35;0.971;0.916;1.000;0.000;;;;;;;1.000;0.000;0;125;0
+64;"Perfil sociodemográfico do autor";"Há menção de que a parte é pessoa trans?";categorical;True;35;0.857;0.741;0.973;-0.048;;;;;;;0.000;0.882;0;125;0
+65;"Perfil sociodemográfico do autor";"O autor está com dificuldades financeiras, desempregado ou tem dificuldade de se manter no emprego?";multichoice;True;21;0.833;0.681;0.986;;0.810;0.837;;;;;;;0;139;0
+68;"Perfil sociodemográfico do autor";"Há menção a um cargo de poder ocupado pelo autor?";categorical;True;35;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;125;0
+70;"Perfil sociodemográfico do autor";"O autor da violência faz uso abusivo de álcool ou de drogas ou de medicamentos?";multichoice;True;31;1.000;1.000;1.000;;1.000;1.000;;;;;;;0;129;0
+71;"Perfil sociodemográfico do autor";"O autor possui alguma deficiência ou é portador de doenças degenerativas que acarretam condição limitante ou de vulnerabilidade física ou mental?";multichoice;True;22;0.909;0.789;1.000;;0.909;0.909;;;;;;;0;138;0
+72;"Perfil sociodemográfico do autor";"O autor da violência tem acesso a arma de fogo?";categorical;True;33;1.000;1.000;1.000;1.000;;;;;;;;;0;127;0
+73;"Dinâmica do relacionamento";"Tipo de vínculo entre vítima e autor da violência";categorical;True;30;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;130;0
+74;"Dinâmica do relacionamento";"Tipo de vínculo romântico/sexual";categorical;True;18;0.889;0.744;1.000;0.816;;;;;;;;;38;142;0
+75;"Dinâmica do relacionamento";"Tipo do relacionamento";categorical;True;25;1.000;1.000;1.000;;;;;;;;;;38;135;0
+76;"Dinâmica do relacionamento";"Tipo de vínculo de parentesco";categorical;True;6;0.833;0.535;1.000;0.727;;;;;;;;;131;154;0
+78;"Dinâmica do relacionamento";"Duração do vínculo entre vítima e autor da violência";numeric;True;20;;328.801;3805.899;;;;0.000;0.000;1.000;1.000;;;36;139;0
+79;"Dinâmica do relacionamento";"Há filhos em comum entre vítima e autor?";boolean;True;32;0.969;0.908;1.000;0.934;;;;;;;1.000;0.950;0;128;0
+80;"Dinâmica do relacionamento";"Número de filhos em comum";numeric;True;13;;1.114;2.117;;;;0.000;0.000;1.000;1.000;;;86;147;0
+81;"Dinâmica do relacionamento";"A vítima tem filhos que não são fruto da relação com o averiguado?";categorical;True;27;0.852;0.718;0.986;0.735;;;;;;;;;0;133;0
+82;"Dinâmica do relacionamento";"Há conflitos de guarda, visita e/ou pensão alimentícia já existentes?";categorical;True;13;0.769;0.540;0.998;0.683;;;;;;;;;62;147;0
+83;"Dinâmica do relacionamento";"Vítima e autor possuem residência comum?";categorical;True;30;0.967;0.902;1.000;0.930;;;;;;;0.917;1.000;0;130;0
+84;"Dinâmica do relacionamento";"Vítima e autor possuem empresa ou sociedade em comum?";categorical;True;29;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;131;0
+85;"Dinâmica do relacionamento";"Houve comunicação anterior a autoridade judicial envolvendo as mesmas partes?";categorical;True;29;0.897;0.786;1.000;0.835;;;;;;;;;0;131;0
+86;"Dinâmica do relacionamento";"Há ciúmes excessivo?";categorical;True;20;0.950;0.854;1.000;0.909;;;;;;;;;0;140;0
+87;"Dinâmica do relacionamento";"O agressor já teve algum desses comportamentos?";multichoice;True;24;0.715;0.544;0.887;;0.667;0.841;;;;;;;0;136;0
+88;"Caracterização do episódio concreto";"A vítima sofreu violência durante período de gravidez?";categorical;False;35;0.971;0.916;1.000;0.942;;;;;;;;;0;125;0
+89;"Caracterização do episódio concreto";"A vítima sofreu violência nos meses seguintes ao parto?";categorical;False;35;0.857;0.741;0.973;0.670;;;;;;;;;0;125;0
+90;"Caracterização do episódio concreto";"A vítima declara dependência econômica do averiguado?";categorical;False;35;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;125;0
+91;"Caracterização do episódio concreto";"A vítima possui renda própria?";categorical;False;35;0.886;0.780;0.991;0.802;;;;;;;;;0;125;0
+92;"Caracterização do episódio concreto";"A vítima considera que tem condições econômicas de suportar a separação do casal?";categorical;False;35;0.943;0.866;1.000;0.885;;;;;;;;;0;125;0
+93;"Caracterização do episódio concreto";"A vítima declara que deseja ser abrigada?";boolean;False;35;0.943;0.866;1.000;0.000;;;;;;;;0.943;0;125;0
+94;"Caracterização do episódio concreto";"A vítima recebeu ajuda de terceiros?";multichoice;False;35;0.614;0.460;0.768;;0.571;0.613;;;;;;;0;125;0
+95;"Caracterização do episódio concreto";"Há menção a influência de terceiro para que a vítima não solicitasse a MPU?";multichoice;False;35;0.971;0.916;1.000;;0.971;0.971;;;;;;;0;125;0
+96;"Caracterização do episódio concreto";"Natureza(s) da violência praticada";multichoice;False;35;0.850;0.792;0.907;;0.486;0.919;;;;;;;0;125;0
+98;"Caracterização do episódio concreto";"De acordo com o relatório de avaliação de risco, houve ocorrência de violências físicas e/ou sexuais?";categorical;False;35;0.714;0.565;0.864;0.599;;;;;;;;;0;125;0
+99;"Caracterização do episódio concreto";"Violência física apontada no formulário de risco";multichoice;False;8;0.979;0.941;1.000;;0.875;0.988;;;;;;;98;152;0
+100;"Caracterização do episódio concreto";"O relato do BO contém informações sobre violências físicas e/ou sexuais?";categorical;False;33;0.818;0.687;0.950;0.633;;;;;;;;;9;127;0
+101;"Caracterização do episódio concreto";"A peça inaugural contém informações sobre violências físicas e/ou sexuais";categorical;False;<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;155;158;0
+103;"Caracterização do episódio concreto";"Houve ameaça de morte no episódio?";categorical;False;35;0.857;0.741;0.973;0.721;;;;;;;;;0;125;0
+104;"Caracterização do episódio concreto";"Há menção a uso de arma no episódio?";categorical;False;35;0.914;0.822;1.000;0.748;;;;;;;1.000;0.897;0;125;0
+107;"Caracterização do episódio concreto";"A vítima necessitou atendimento médico ou internação?";multichoice;False;35;0.829;0.704;0.953;;0.829;0.838;;;;;;;0;125;0
+108;"Caracterização do episódio concreto";"Foi requisitado exame de corpo de delito?";boolean;False;35;0.914;0.822;1.000;0.825;;;;;;;1.000;0.864;0;125;0
+109;"Caracterização do episódio concreto";"Há menção à presença de crianças durante o episódio?";multichoice;False;35;0.943;0.866;1.000;;0.943;0.943;;;;;;;0;125;0
+110;"Caracterização do episódio concreto";"Havia testemunhas no episódio?";multichoice;False;35;0.886;0.780;0.991;;0.886;0.886;;;;;;;0;125;0
+111;"Histórico de escalada e reincidência";"Há violências anteriores?";multichoice;True;29;1.000;1.000;1.000;;1.000;1.000;;;;;;;0;131;0
+112;"Histórico de escalada e reincidência";"Houve crescimento na frequência de agressões nos últimos meses?";multichoice;True;29;0.966;0.899;1.000;;0.966;0.966;;;;;;;0;131;0
+113;"Histórico de escalada e reincidência";"Há registro de descumprimento anterior de medidas protetivas?";multichoice;True;28;1.000;1.000;1.000;;1.000;1.000;;;;;;;0;132;0
+114;"Histórico de escalada e reincidência";"Há registro de prisão anterior do autor?";multichoice;True;27;0.963;0.892;1.000;;0.963;0.963;;;;;;;0;133;0
+115;"Histórico de escalada e reincidência";"O autor já praticou violência contra terceiros?";multichoice;True;19;0.842;0.678;1.000;;0.842;0.857;;;;;;;0;141;0
+116;"Histórico de escalada e reincidência";"Há histórico de violência do autor contra outras parceiras?";categorical;True;30;0.900;0.793;1.000;-0.034;;;;;;;;;0;130;0
+117;"Trâmite processual";"Vara responsável pelo processamento do pedido";categorical;False;35;0.971;0.916;1.000;0.962;;;;;;;;;0;125;0
+119;"Trâmite processual";"A demanda passou primeiro pela Vara de Plantão?";boolean;False;35;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;125;0
+120;"Trâmite processual";"Data de abertura dos autos";date;False;35;0.886;0.780;0.991;0.883;;;;;;;;;0;125;0
+121;"Trâmite processual";"Manifestação do Ministério Público (MP) sobre o pedido";categorical;False;35;0.971;0.916;1.000;0.945;;;;;;;;;0;125;0
+122;"Trâmite processual";"Data da manifestação do MP";date;False;25;0.720;0.544;0.896;0.712;;;;;;;;;52;134;0
+123;"Trâmite processual";"Decisão após o primeiro pedido de MPU";categorical;False;35;0.829;0.704;0.953;0.706;;;;;;;;;<5;125;0
+125;"Trâmite processual";"Data do deferimento ou indeferimento do pedido";date;False;35;0.971;0.916;1.000;0.971;;;;;;;;;<5;125;0
+126;"Trâmite processual";"Data da intimação do autor da violência sobre as MPUs";date;False;28;0.786;0.634;0.938;0.772;;;;;;;;;<5;132;0
+134;"Trâmite processual";"MPUs concedidas";multichoice;False;25;0.861;0.749;0.974;;0.760;0.913;;;;;;;46;131;0
+135;"Trâmite processual";"Houve manifestação/ pedido de revogação das MPUs pela própria vítima?";boolean;False;32;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;0;128;0
+136;"Trâmite processual";"Data do pedido de revogação pela vítima";date;False;<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;139;156;0
+137;"Trâmite processual";"Manifestação do MP sobre o pedido de revogação";categorical;False;<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;138;156;0
+138;"Trâmite processual";"Decisão sobre o pedido de revogação";categorical;False;<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;140;156;0
+140;"Trâmite processual";"Data da decisão sobre a revogação da MPU";date;False;<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;n<5;139;156;0
+141;"Trâmite processual";"Houve revogação das MPUs sem pedido/manifestação da vítima?";boolean;False;32;0.938;0.854;1.000;0.818;;;;;;;1.000;0.923;0;128;0
+142;"Trâmite processual";"Houve revogação por ausência de manifestação da vítima sobre a necessidade de manutenção das MPUs?";boolean;False;6;1.000;1.000;1.000;1.000;;;;;;;1.000;1.000;122;154;0
+144;"Trâmite processual";"Data da decisão que revogou a MPU sem pedido da vítima";date;False;6;1.000;1.000;1.000;1.000;;;;;;;;;122;154;0
+145;"Trâmite processual";"Houve pedido para reinstaurar a MPU?";boolean;False;32;0.969;0.908;1.000;0.000;;;;;;;0.000;1.000;0;128;0
+151;"Trâmite processual";"A vítima manifestou interesse em representar criminalmente contra o autor?";boolean;False;32;0.906;0.805;1.000;0.812;;;;;;;1.000;0.812;0;128;0
+152;"Trâmite processual";"Há notícia de instauração de inquérito policial?";boolean;False;32;0.719;0.563;0.875;0.450;;;;;;;0.933;0.529;0;128;0
+153;"Outras demandas";"Houve prisão em flagrante do autor?";boolean;False;31;0.935;0.849;1.000;0.000;;;;;;;;0.935;0;129;0
+154;"Outras demandas";"Há solicitação de MPU envolvendo direito de família?";multichoice;False;31;0.858;0.746;0.969;;0.806;0.833;;;;;;;0;129;0
+156;"Outras demandas";"Há informação sobre ação de separação entre as partes?";boolean;False;30;0.967;0.902;1.000;0.870;;;;;;;0.800;1.000;0;130;0
+157;"Outras demandas";"A vítima manifestou interesse em demandas de família (fora da sede de medida protetiva)?";multichoice;False;30;0.725;0.578;0.872;;0.667;0.716;;;;;;;0;130;0

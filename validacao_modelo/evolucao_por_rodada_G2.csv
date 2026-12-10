@@ -1,0 +1,108 @@
+q;rotulo;acuracia_9eacb2b4;pares_9eacb2b4;acuracia_af6dd4ee;pares_af6dd4ee
+1;"O processo está no escopo?";0.694;62;0.726;62
+2;"Peça inaugural do processo";1.000;41;1.000;41
+4;"Duração da violência descrita";0.927;41;0.902;41
+5;"Data da ocorrência/do fato";0.902;41;0.927;41
+6;"País do local da ocorrência";1.000;55;1.000;55
+8;"ESTADO (ou equivalente)";1.000;55;1.000;55
+10;"CEP";;41;;41
+14;"Tipo de local";0.923;39;0.897;39
+16;"Data em que o BO foi iniciado";0.974;39;0.974;39
+19;"Delegacia que a vítima procurou para lavrar o BO";0.921;38;0.921;38
+21;"Modalidade de registro do BO";1.000;38;1.000;38
+22;"A vítima compareceu pessoalmente ao plantão para realizar o BO?";1.000;38;1.000;38
+23;"A vítima compareceu acompanhada de advogado?";1.000;31;1.000;31
+24;"O autor da violência compareceu ao plantão durante a lavratura do BO?";0.921;38;0.921;38
+25;"O autor da violência compareceu acompanhado de advogado?";1.000;5;1.000;5
+27;"Consta relatório de avaliação de risco junto ao pedido?";0.872;39;0.821;39
+28;"MPUs solicitadas";0.879;40;0.846;40
+30;"Idade da vítima (anos completos)";;28;;28
+31;"Faixa etária da vítima";1.000;29;1.000;29
+32;"Nacionalidade da vítima";0.920;50;0.900;50
+34;"Raça/cor/etnia da vítima";0.964;28;1.000;28
+35;"Situação de moradia da vítima";0.840;25;0.833;25
+41;"Escolaridade da vítima";1.000;27;1.000;27
+43;"A vítima recebe algum auxílio ou benefício social?";1.000;27;1.000;27
+44;"Orientação sexual da vítima";0.700;30;0.967;30
+45;"Expressão de gênero da vítima";1.000;30;1.000;30
+46;"Há menção de que a parte é pessoa trans?";1.000;30;1.000;30
+47;"A vítima possui alguma deficiência ou é portadora de doenças degenerativas que acarretam condição limitante ou de vulnerabilidade física ou mental?";0.857;21;0.905;21
+48;"A vítima possui outro tipo de doença diagnosticada?";0.808;26;0.808;26
+51;"A vítima realiza acompanhamento em saúde mental?";0.966;29;0.966;29
+52;"Idade do autor da violência (anos completos)";;30;;30
+53;"Faixa etária do autor da violência";0.970;33;0.970;33
+54;"Nacionalidade do autor da violência";0.889;54;0.836;55
+56;"Raça/cor/etnia do autor da violência";0.893;28;0.929;28
+57;"Situação de moradia do autor";0.889;27;0.889;27
+61;"Escolaridade do autor da violência";0.929;28;0.929;28
+62;"Orientação sexual do autor da violência";0.800;35;1.000;35
+63;"Expressão de gênero do autor da violência";1.000;35;0.971;35
+64;"Há menção de que a parte é pessoa trans?";0.886;35;0.857;35
+65;"O autor está com dificuldades financeiras, desempregado ou tem dificuldade de se manter no emprego?";0.905;21;0.833;21
+68;"Há menção a um cargo de poder ocupado pelo autor?";1.000;35;1.000;35
+70;"O autor da violência faz uso abusivo de álcool ou de drogas ou de medicamentos?";1.000;31;1.000;31
+71;"O autor possui alguma deficiência ou é portador de doenças degenerativas que acarretam condição limitante ou de vulnerabilidade física ou mental?";0.955;22;0.909;22
+72;"O autor da violência tem acesso a arma de fogo?";1.000;33;1.000;33
+73;"Tipo de vínculo entre vítima e autor da violência";1.000;30;1.000;30
+74;"Tipo de vínculo romântico/sexual";0.833;18;0.889;18
+75;"Tipo do relacionamento";1.000;25;1.000;25
+76;"Tipo de vínculo de parentesco";0.833;6;0.833;6
+78;"Duração do vínculo entre vítima e autor da violência";;21;;20
+79;"Há filhos em comum entre vítima e autor?";0.812;32;0.969;32
+80;"Número de filhos em comum";;13;;13
+81;"A vítima tem filhos que não são fruto da relação com o averiguado?";0.778;27;0.852;27
+82;"Há conflitos de guarda, visita e/ou pensão alimentícia já existentes?";0.692;13;0.769;13
+83;"Vítima e autor possuem residência comum?";0.900;30;0.967;30
+84;"Vítima e autor possuem empresa ou sociedade em comum?";0.586;29;1.000;29
+85;"Houve comunicação anterior a autoridade judicial envolvendo as mesmas partes?";0.897;29;0.897;29
+86;"Há ciúmes excessivo?";1.000;20;0.950;20
+87;"O agressor já teve algum desses comportamentos?";0.708;24;0.715;24
+88;"A vítima sofreu violência durante período de gravidez?";0.943;35;0.971;35
+89;"A vítima sofreu violência nos meses seguintes ao parto?";1.000;35;0.857;35
+90;"A vítima declara dependência econômica do averiguado?";1.000;35;1.000;35
+91;"A vítima possui renda própria?";0.914;35;0.886;35
+92;"A vítima considera que tem condições econômicas de suportar a separação do casal?";0.943;35;0.943;35
+93;"A vítima declara que deseja ser abrigada?";0.943;35;0.943;35
+94;"A vítima recebeu ajuda de terceiros?";0.567;35;0.614;35
+95;"Há menção a influência de terceiro para que a vítima não solicitasse a MPU?";0.971;35;0.971;35
+96;"Natureza(s) da violência praticada";0.876;35;0.850;35
+98;"De acordo com o relatório de avaliação de risco, houve ocorrência de violências físicas e/ou sexuais?";0.800;35;0.714;35
+99;"Violência física apontada no formulário de risco";1.000;8;0.979;8
+100;"O relato do BO contém informações sobre violências físicas e/ou sexuais?";0.818;33;0.818;33
+101;"A peça inaugural contém informações sobre violências físicas e/ou sexuais";n<5;<5;n<5;<5
+103;"Houve ameaça de morte no episódio?";0.629;35;0.857;35
+104;"Há menção a uso de arma no episódio?";0.886;35;0.914;35
+107;"A vítima necessitou atendimento médico ou internação?";0.800;35;0.829;35
+108;"Foi requisitado exame de corpo de delito?";0.914;35;0.914;35
+109;"Há menção à presença de crianças durante o episódio?";0.943;35;0.943;35
+110;"Havia testemunhas no episódio?";0.886;35;0.886;35
+111;"Há violências anteriores?";1.000;29;1.000;29
+112;"Houve crescimento na frequência de agressões nos últimos meses?";1.000;29;0.966;29
+113;"Há registro de descumprimento anterior de medidas protetivas?";0.929;28;1.000;28
+114;"Há registro de prisão anterior do autor?";0.944;27;0.963;27
+115;"O autor já praticou violência contra terceiros?";0.789;19;0.842;19
+116;"Há histórico de violência do autor contra outras parceiras?";0.900;30;0.900;30
+117;"Vara responsável pelo processamento do pedido";0.743;35;0.971;35
+119;"A demanda passou primeiro pela Vara de Plantão?";1.000;35;1.000;35
+120;"Data de abertura dos autos";0.886;35;0.886;35
+121;"Manifestação do Ministério Público (MP) sobre o pedido";0.971;35;0.971;35
+122;"Data da manifestação do MP";0.750;24;0.720;25
+123;"Decisão após o primeiro pedido de MPU";0.829;35;0.829;35
+125;"Data do deferimento ou indeferimento do pedido";0.943;35;0.971;35
+126;"Data da intimação do autor da violência sobre as MPUs";0.786;28;0.786;28
+134;"MPUs concedidas";0.771;23;0.861;25
+135;"Houve manifestação/ pedido de revogação das MPUs pela própria vítima?";1.000;32;1.000;32
+136;"Data do pedido de revogação pela vítima";n<5;<5;n<5;<5
+137;"Manifestação do MP sobre o pedido de revogação";n<5;<5;n<5;<5
+138;"Decisão sobre o pedido de revogação";n<5;<5;n<5;<5
+140;"Data da decisão sobre a revogação da MPU";n<5;<5;n<5;<5
+141;"Houve revogação das MPUs sem pedido/manifestação da vítima?";0.906;32;0.938;32
+142;"Houve revogação por ausência de manifestação da vítima sobre a necessidade de manutenção das MPUs?";0.833;6;1.000;6
+144;"Data da decisão que revogou a MPU sem pedido da vítima";1.000;6;1.000;6
+145;"Houve pedido para reinstaurar a MPU?";0.969;32;0.969;32
+151;"A vítima manifestou interesse em representar criminalmente contra o autor?";0.906;32;0.906;32
+152;"Há notícia de instauração de inquérito policial?";0.781;32;0.719;32
+153;"Houve prisão em flagrante do autor?";1.000;31;0.935;31
+154;"Há solicitação de MPU envolvendo direito de família?";0.761;31;0.858;31
+156;"Há informação sobre ação de separação entre as partes?";0.967;30;0.967;30
+157;"A vítima manifestou interesse em demandas de família (fora da sede de medida protetiva)?";0.703;30;0.725;30

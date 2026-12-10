@@ -1,0 +1,2367 @@
+{
+ "fim": "2026-11-29T20:50:50",
+ "execucao": "producao_gpt6luna_v3",
+ "amostra": "amostra_2025",
+ "instrumento": "v2",
+ "execucao_instrumento_modelo": [
+  {
+   "versao_instrumento": "v3",
+   "modelo": "gpt-6-luna_violencia_domestica",
+   "versao_api": "2025-01-01-preview"
+  }
+ ],
+ "minimo": 5,
+ "contexto": {
+  "amostra": {
+   "tabela": "amostra_2025",
+   "processos_sorteados": 2000
+  },
+  "excluidos_por_estarem_em": {
+   "execucoes": [],
+   "processos": 0
+  },
+  "processos_avaliados": 2000,
+  "q1_por_valor": {
+   "não — fora do escopo.": 1,
+   "fora do escopo": 1,
+   "não é possível determinar": 2,
+   "não — fora do escopo": 1,
+   "sim": 1929,
+   "(vazio)": 4,
+   "não": 62
+  },
+  "processos_no_escopo": 1929,
+  "ajuizamento": {
+   "de": "2025-01-01",
+   "ate": "2025-12-26"
+  },
+  "por_ano": {
+   "2025": 1929
+  },
+  "por_mes_de_ajuizamento": {
+   "2025-01": 169,
+   "2025-02": 159,
+   "2025-03": 196,
+   "2025-04": 148,
+   "2025-05": 150,
+   "2025-06": 131,
+   "2025-07": 156,
+   "2025-08": 173,
+   "2025-09": 179,
+   "2025-10": 150,
+   "2025-11": 157,
+   "2025-12": 161
+  },
+  "por_classe": {
+   "1268": 1925,
+   "12423": "n<5"
+  }
+ },
+ "perguntas": {
+  "5": {
+   "rotulo": "Data da ocorrência/do fato",
+   "secao": "Identificação do fato",
+   "tipo": "date",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 6,
+    "respondida": 1923
+   },
+   "datas": {
+    "por_ano": {
+     "2012": "n<5",
+     "2017": "n<5",
+     "2019": "n<5",
+     "2022": "n<5",
+     "2023": "n<5",
+     "2024": 43,
+     "2025": 1873
+    },
+    "por_mes_do_ano": {
+     "1": 163,
+     "2": 170,
+     "3": 193,
+     "4": 149,
+     "5": 153,
+     "6": 142,
+     "7": 145,
+     "8": 171,
+     "9": 166,
+     "10": 150,
+     "11": 163,
+     "12": 157
+    },
+    "por_dia_da_semana": {
+     "domingo": 366,
+     "segunda": 276,
+     "terça": 261,
+     "quarta": 238,
+     "quinta": 240,
+     "sexta": 229,
+     "sábado": 312
+    },
+    "dias_ate_o_ajuizamento": {
+     "0 (mesmo dia)": 533,
+     "1 a 2": 824,
+     "3 a 7": 291,
+     "31 a 90": 65,
+     "8 a 30": 155,
+     "91 a 365": 43,
+     "data ilegível": "n<5",
+     "mais de 365": 11
+    },
+    "dias_ate_o_ajuizamento_quantis": {
+     "p25": 0.0,
+     "p50": 1.0,
+     "p75": 3.0,
+     "p90": 13.0
+    }
+   }
+  },
+  "31": {
+   "rotulo": "Faixa etária da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1926,
+    "sem_informacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Adulta (18–59 anos)",
+     "processos": 1731
+    },
+    {
+     "valor": "Idosa (60 anos ou mais)",
+     "processos": 123
+    },
+    {
+     "valor": "Adolescente (12–17 anos)",
+     "processos": 56
+    },
+    {
+     "valor": "Criança (0–11 anos)",
+     "processos": 16
+    },
+    {
+     "valor": "Não informado",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "32": {
+   "rotulo": "Nacionalidade da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 7,
+    "respondida": 1922
+   },
+   "valores": [
+    {
+     "valor": "Brasil",
+     "processos": 1904
+    },
+    {
+     "valor": "Outro",
+     "processos": 18
+    },
+    {
+     "valor": "Não informado",
+     "processos": 7,
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "34": {
+   "rotulo": "Raça/cor/etnia da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1849,
+    "sem_informacao": 80
+   },
+   "valores": [
+    {
+     "valor": "Branca",
+     "processos": 1002
+    },
+    {
+     "valor": "Parda",
+     "processos": 686
+    },
+    {
+     "valor": "Preta",
+     "processos": 147
+    },
+    {
+     "valor": "Não informado",
+     "processos": 80
+    },
+    {
+     "valor": "Amarela",
+     "processos": 10
+    },
+    {
+     "valor": "Indígena",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "35": {
+   "rotulo": "Situação de moradia da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 597,
+    "respondida": 1332
+   },
+   "valores": [
+    {
+     "valor": "Não informado",
+     "processos": 600
+    },
+    {
+     "valor": "Alugada",
+     "processos": 547
+    },
+    {
+     "valor": "Própria",
+     "processos": 540
+    },
+    {
+     "valor": "Está/esteve abrigada",
+     "processos": 203
+    },
+    {
+     "valor": "De favor",
+     "processos": 174
+    },
+    {
+     "valor": "Outras formas de ocupação",
+     "processos": 31
+    },
+    {
+     "valor": "Outro",
+     "processos": 22
+    },
+    {
+     "valor": "Assentada (MST/favela/etc)",
+     "processos": "n<5"
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1746,
+    "2": 177,
+    "3": 6
+   }
+  },
+  "41": {
+   "rotulo": "Escolaridade da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 529,
+    "respondida": 1400
+   },
+   "valores": [
+    {
+     "valor": "2º Grau completo",
+     "processos": 592
+    },
+    {
+     "valor": "Não informado",
+     "processos": 529
+    },
+    {
+     "valor": "Superior completo",
+     "processos": 227
+    },
+    {
+     "valor": "1º Grau incompleto",
+     "processos": 189
+    },
+    {
+     "valor": "2º grau incompleto",
+     "processos": 150
+    },
+    {
+     "valor": "Superior incompleto",
+     "processos": 117
+    },
+    {
+     "valor": "1º Grau completo",
+     "processos": 111
+    },
+    {
+     "valor": "Analfabeto",
+     "processos": 11
+    },
+    {
+     "valor": "Pós-graduação",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "44": {
+   "rotulo": "Orientação sexual da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1928,
+    "nao_se_aplica": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Heteronormativo (implícito)",
+     "processos": 1898
+    },
+    {
+     "valor": "Queer",
+     "processos": 27
+    },
+    {
+     "valor": "Heteronormativo (explícito)",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "45": {
+   "rotulo": "Expressão de gênero da vítima",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1929
+   },
+   "valores": [
+    {
+     "valor": "Feminino",
+     "processos": 1928
+    },
+    {
+     "valor": "Masculino",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "46": {
+   "rotulo": "Há menção de que a parte é pessoa trans?",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1929
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1928
+    },
+    {
+     "valor": "Sim",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "47": {
+   "rotulo": "A vítima possui alguma deficiência ou é portadora de doenças degenerativas que acarretam condição limitante ou de vulnerabilidade física ou mental?",
+   "secao": "Perfil sociodemográfico da vítima",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1345,
+    "sem_informacao": 584
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1184
+    },
+    {
+     "valor": "Não informado",
+     "processos": 584
+    },
+    {
+     "valor": "Sim (física)",
+     "processos": 67
+    },
+    {
+     "valor": "Sim (mental)",
+     "processos": 61
+    },
+    {
+     "valor": "Sim (não especificada)",
+     "processos": 46
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1916,
+    "2": 13
+   }
+  },
+  "53": {
+   "rotulo": "Faixa etária do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 33,
+    "respondida": 1896
+   },
+   "valores": [
+    {
+     "valor": "Adulta (18–59 anos)",
+     "processos": 1803
+    },
+    {
+     "valor": "Idosa (60 anos ou mais)",
+     "processos": 86
+    },
+    {
+     "valor": "Não informado",
+     "processos": 33
+    },
+    {
+     "valor": "Adolescente (12–17 anos)",
+     "processos": 6
+    },
+    {
+     "valor": "(fora das opções)",
+     "processos": "n<5",
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "54": {
+   "rotulo": "Nacionalidade do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1919,
+    "sem_informacao": 10
+   },
+   "valores": [
+    {
+     "valor": "Brasil",
+     "processos": 1885
+    },
+    {
+     "valor": "Outro",
+     "processos": 34
+    },
+    {
+     "valor": "Não informado",
+     "processos": 10,
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "56": {
+   "rotulo": "Raça/cor/etnia do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 248,
+    "respondida": 1681
+   },
+   "valores": [
+    {
+     "valor": "Branca",
+     "processos": 889
+    },
+    {
+     "valor": "Parda",
+     "processos": 669
+    },
+    {
+     "valor": "Não informado",
+     "processos": 248
+    },
+    {
+     "valor": "Preta",
+     "processos": 116
+    },
+    {
+     "valor": "Amarela",
+     "processos": "n<5"
+    },
+    {
+     "valor": "Albina",
+     "processos": "n<5"
+    },
+    {
+     "valor": "Indígena",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "57": {
+   "rotulo": "Situação de moradia do autor",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 1408,
+    "respondida": 521
+   },
+   "valores": [
+    {
+     "valor": "Não informado",
+     "processos": 1410
+    },
+    {
+     "valor": "Alugada",
+     "processos": 227
+    },
+    {
+     "valor": "Própria",
+     "processos": 179
+    },
+    {
+     "valor": "De favor",
+     "processos": 70
+    },
+    {
+     "valor": "Outras formas de ocupação",
+     "processos": 39
+    },
+    {
+     "valor": "Outro",
+     "processos": 18
+    },
+    {
+     "valor": "Assentado (MST/favela/etc)",
+     "processos": 9
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1907,
+    "2": 21,
+    "3": "n<5"
+   }
+  },
+  "61": {
+   "rotulo": "Escolaridade do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1292,
+    "sem_informacao": 637
+   },
+   "valores": [
+    {
+     "valor": "Não informado",
+     "processos": 637
+    },
+    {
+     "valor": "2º Grau completo",
+     "processos": 579
+    },
+    {
+     "valor": "1º Grau incompleto",
+     "processos": 247
+    },
+    {
+     "valor": "1º Grau completo",
+     "processos": 151
+    },
+    {
+     "valor": "2º grau incompleto",
+     "processos": 131
+    },
+    {
+     "valor": "Superior completo",
+     "processos": 129
+    },
+    {
+     "valor": "Superior incompleto",
+     "processos": 35
+    },
+    {
+     "valor": "Analfabeto",
+     "processos": 18
+    },
+    {
+     "valor": "Pós-graduação",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "62": {
+   "rotulo": "Orientação sexual do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": 18,
+    "respondida": 1907,
+    "nao_se_aplica": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Heteronormativo (implícito)",
+     "processos": 1882
+    },
+    {
+     "valor": "Queer",
+     "processos": 22
+    },
+    {
+     "valor": "Não informado",
+     "processos": 18,
+     "fora_das_opcoes": true
+    },
+    {
+     "valor": "Heteronormativo (explícito)",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "63": {
+   "rotulo": "Expressão de gênero do autor da violência",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1929
+   },
+   "valores": [
+    {
+     "valor": "Masculino",
+     "processos": 1852
+    },
+    {
+     "valor": "Feminino",
+     "processos": 77
+    }
+   ]
+  },
+  "64": {
+   "rotulo": "Há menção de que a parte é pessoa trans?",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1929
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1913
+    },
+    {
+     "valor": "Sim",
+     "processos": 16
+    }
+   ]
+  },
+  "65": {
+   "rotulo": "O autor está com dificuldades financeiras, desempregado ou tem dificuldade de se manter no emprego?",
+   "secao": "Perfil sociodemográfico do autor",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1363,
+    "sem_informacao": 566
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 683
+    },
+    {
+     "valor": "Não informado",
+     "processos": 566
+    },
+    {
+     "valor": "Sim (desempregado)",
+     "processos": 376
+    },
+    {
+     "valor": "Sim (sem mais informações)",
+     "processos": 263
+    },
+    {
+     "valor": "Sim (dificuldade financeira)",
+     "processos": 78
+    },
+    {
+     "valor": "Sim (dificuldade de se manter no emprego)",
+     "processos": 15
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1877,
+    "2": 52
+   }
+  },
+  "73": {
+   "rotulo": "Tipo de vínculo entre vítima e autor da violência",
+   "secao": "Dinâmica do relacionamento",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1929
+   },
+   "valores": [
+    {
+     "valor": "Romântico/sexual",
+     "processos": 1597
+    },
+    {
+     "valor": "Parentesco",
+     "processos": 315
+    },
+    {
+     "valor": "Sem relação íntima de afeto e que não se aplica a nenhuma anterior",
+     "processos": 10
+    },
+    {
+     "valor": "Amizade",
+     "processos": "n<5"
+    },
+    {
+     "valor": "Trabalhista",
+     "processos": "n<5"
+    }
+   ]
+  },
+  "75": {
+   "rotulo": "Tipo do relacionamento",
+   "secao": "Dinâmica do relacionamento",
+   "tipo": "categorical",
+   "condicao": {
+    "logica": "AND",
+    "itens": [
+     {
+      "n": 73,
+      "valor": "Romântico/sexual"
+     }
+    ]
+   },
+   "situacoes": {
+    "nao_se_aplica": 332,
+    "respondida": 1597
+   },
+   "valores": [
+    {
+     "valor": "Heteroafetivo",
+     "processos": 1579
+    },
+    {
+     "valor": "Homoafetivo",
+     "processos": 18
+    }
+   ]
+  },
+  "82": {
+   "rotulo": "Há conflitos de guarda, visita e/ou pensão alimentícia já existentes?",
+   "secao": "Dinâmica do relacionamento",
+   "tipo": "categorical",
+   "condicao": {
+    "logica": "OR",
+    "itens": [
+     {
+      "n": 79,
+      "valor": "Sim"
+     },
+     {
+      "n": 81,
+      "valor": "Sim"
+     }
+    ]
+   },
+   "situacoes": {
+    "respondida": 1035,
+    "nao_se_aplica": 512,
+    "sem_informacao": 382
+   },
+   "listas": 44,
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 652
+    },
+    {
+     "valor": "Não informado",
+     "processos": 382
+    },
+    {
+     "valor": "Sim (não especificado)",
+     "processos": 193
+    },
+    {
+     "valor": "Sim (pensão alimentícia)",
+     "processos": 93
+    },
+    {
+     "valor": "Sim (visitas)",
+     "processos": 78
+    },
+    {
+     "valor": "Sim (guarda)",
+     "processos": 77
+    },
+    {
+     "valor": "(fora das opções)",
+     "processos": 12,
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "117": {
+   "rotulo": "Vara responsável pelo processamento do pedido",
+   "secao": "Trâmite processual",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "sem_informacao": "n<5",
+    "nao_se_aplica": 32,
+    "respondida": 1896
+   },
+   "valores": [
+    {
+     "valor": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 838
+    },
+    {
+     "valor": "Criminal comum",
+     "processos": 559
+    },
+    {
+     "valor": "Vara de Competência Cumulativa",
+     "processos": 344
+    },
+    {
+     "valor": "Vara única",
+     "processos": 109
+    },
+    {
+     "valor": "Outra",
+     "processos": 31
+    },
+    {
+     "valor": "Juizado Especial Criminal (JECRIM)",
+     "processos": 15
+    },
+    {
+     "valor": "Não informado",
+     "processos": "n<5",
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "123": {
+   "rotulo": "Decisão após o primeiro pedido de MPU",
+   "secao": "Trâmite processual",
+   "tipo": "categorical",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1831,
+    "nao_se_aplica": 97,
+    "erro_interpretacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Deferiu parcialmente as MPUs solicitas",
+     "processos": 1022
+    },
+    {
+     "valor": "Deferiu as MPUs solicitadas",
+     "processos": 512
+    },
+    {
+     "valor": "Indeferiu o pedido",
+     "processos": 289
+    },
+    {
+     "valor": "Encaminhou para setor técnico",
+     "processos": 8
+    }
+   ]
+  },
+  "124": {
+   "rotulo": "Transcrição da decisão que deferiu ou indeferiu a MPU",
+   "secao": "Trâmite processual",
+   "tipo": "freetext",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1830,
+    "nao_se_aplica": 98,
+    "erro_interpretacao": "n<5"
+   }
+  },
+  "134": {
+   "rotulo": "MPUs concedidas",
+   "secao": "Trâmite processual",
+   "tipo": "multichoice",
+   "condicao": {
+    "logica": "OR",
+    "itens": [
+     {
+      "n": 123,
+      "valor": "Deferiu as MPUs solicitadas"
+     },
+     {
+      "n": 123,
+      "valor": "Deferiu parcialmente as MPUs solicitas"
+     }
+    ]
+   },
+   "situacoes": {
+    "nao_se_aplica": 396,
+    "respondida": 1533
+   },
+   "valores": [
+    {
+     "valor": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "processos": 1513
+    },
+    {
+     "valor": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "processos": 1501
+    },
+    {
+     "valor": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "processos": 917
+    },
+    {
+     "valor": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "processos": 450
+    },
+    {
+     "valor": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "processos": 85
+    },
+    {
+     "valor": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "processos": 77
+    },
+    {
+     "valor": "Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor",
+     "processos": 62
+    },
+    {
+     "valor": "Outra",
+     "processos": 51
+    },
+    {
+     "valor": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "processos": 45
+    },
+    {
+     "valor": "Restrição ou suspensão das visitas do agressor",
+     "processos": 33
+    },
+    {
+     "valor": "Suspensão da posse ou restrição do porte de armas; com comunicação ao órgão competente; nos termos da Lei 10.826 de 22.12.03.",
+     "processos": 22
+    },
+    {
+     "valor": "Restituição de bens indevidamente subtraídos pelo agressor a ofendida",
+     "processos": 8
+    },
+    {
+     "valor": "Determinar a separação de corpos",
+     "processos": 7
+    },
+    {
+     "valor": "Solicita a requerente a guarda do(s) filho(s)",
+     "processos": 7
+    },
+    {
+     "valor": "Determinação de prestação de alimentos provisionais ou provisórios",
+     "processos": 5
+    },
+    {
+     "valor": "(nenhuma opção)",
+     "processos": "n<5"
+    },
+    {
+     "valor": "Não especificada",
+     "processos": "n<5"
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 21,
+    "2": 370,
+    "3": 720,
+    "4": 277,
+    "5": 109,
+    "6": 30,
+    "7": "n<5",
+    "8": "n<5"
+   }
+  },
+  "151": {
+   "rotulo": "A vítima manifestou interesse em representar criminalmente contra o autor?",
+   "secao": "Trâmite processual",
+   "tipo": "boolean",
+   "condicao": null,
+   "situacoes": {
+    "nao_se_aplica": "n<5",
+    "respondida": 1927,
+    "erro_interpretacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1001
+    },
+    {
+     "valor": "Sim",
+     "processos": 919
+    },
+    {
+     "valor": "(fora das opções)",
+     "processos": 7,
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "154": {
+   "rotulo": "Há solicitação de MPU envolvendo direito de família?",
+   "secao": "Outras demandas",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "nao_se_aplica": "n<5",
+    "sem_informacao": 101,
+    "respondida": 1826,
+    "erro_interpretacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1510
+    },
+    {
+     "valor": "Restrição ou suspensão de visitas",
+     "processos": 216
+    },
+    {
+     "valor": "Guarda do(s) filho(s)",
+     "processos": 130
+    },
+    {
+     "valor": "Não informado",
+     "processos": 108
+    },
+    {
+     "valor": "Prestação de alimentos para filho(s)",
+     "processos": 98
+    },
+    {
+     "valor": "Outros",
+     "processos": 85
+    },
+    {
+     "valor": "Prestação de alimentos para a vítima",
+     "processos": 19
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1778,
+    "2": 81,
+    "3": 47,
+    "4": 20,
+    "5": "n<5"
+   }
+  },
+  "156": {
+   "rotulo": "Há informação sobre ação de separação entre as partes?",
+   "secao": "Outras demandas",
+   "tipo": "boolean",
+   "condicao": null,
+   "situacoes": {
+    "nao_se_aplica": "n<5",
+    "respondida": 1927,
+    "erro_interpretacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1750
+    },
+    {
+     "valor": "Sim",
+     "processos": 172
+    },
+    {
+     "valor": "(fora das opções)",
+     "processos": 5,
+     "fora_das_opcoes": true
+    }
+   ]
+  },
+  "157": {
+   "rotulo": "A vítima manifestou interesse em demandas de família (fora da sede de medida protetiva)?",
+   "secao": "Outras demandas",
+   "tipo": "multichoice",
+   "condicao": null,
+   "situacoes": {
+    "respondida": 1927,
+    "nao_se_aplica": "n<5",
+    "erro_interpretacao": "n<5"
+   },
+   "valores": [
+    {
+     "valor": "Não",
+     "processos": 1388
+    },
+    {
+     "valor": "Divórcio",
+     "processos": 260
+    },
+    {
+     "valor": "Guarda",
+     "processos": 195
+    },
+    {
+     "valor": "Prestação de alimentos para filho(s)",
+     "processos": 176
+    },
+    {
+     "valor": "Visita",
+     "processos": 166
+    },
+    {
+     "valor": "Outros",
+     "processos": 55
+    },
+    {
+     "valor": "Prestação de alimentos para a vítima",
+     "processos": 7
+    }
+   ],
+   "opcoes_por_processo": {
+    "1": 1731,
+    "2": 100,
+    "3": 76,
+    "4": 13,
+    "5": 6,
+    "6": "n<5"
+   }
+  }
+ },
+ "cruzamentos": [
+  {
+   "linhas": 134,
+   "colunas": 117,
+   "celulas": [
+    {
+     "a": "(nenhuma opção)",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": "n<5"
+    },
+    {
+     "a": "(nenhuma opção)",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Criminal comum",
+     "processos": 5
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 26
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Outra",
+     "processos": "n<5"
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 6
+    },
+    {
+     "a": "Acompanhamento psicossocial do agressor; por meio de atendimento individual",
+     "b": "Vara única",
+     "processos": 5
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Criminal comum",
+     "processos": 106
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 196
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Outra",
+     "processos": 11
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 88
+    },
+    {
+     "a": "Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida",
+     "b": "Vara única",
+     "processos": 34
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Criminal comum",
+     "processos": 26
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 24
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Outra",
+     "processos": "n<5"
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 18
+    },
+    {
+     "a": "Comparecimento do agressor a programas de recuperação e reeducação",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinar a separação de corpos",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinar a separação de corpos",
+     "b": "Outra",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinar a separação de corpos",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinação de prestação de alimentos provisionais ou provisórios",
+     "b": "Criminal comum",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinação de prestação de alimentos provisionais ou provisórios",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": "n<5"
+    },
+    {
+     "a": "Determinação de prestação de alimentos provisionais ou provisórios",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "b": "Criminal comum",
+     "processos": 27
+    },
+    {
+     "a": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 38
+    },
+    {
+     "a": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "b": "Outra",
+     "processos": "n<5"
+    },
+    {
+     "a": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 11
+    },
+    {
+     "a": "Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não especificada",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Outra",
+     "b": "Criminal comum",
+     "processos": 12
+    },
+    {
+     "a": "Outra",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 23
+    },
+    {
+     "a": "Outra",
+     "b": "Outra",
+     "processos": "n<5"
+    },
+    {
+     "a": "Outra",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 10
+    },
+    {
+     "a": "Outra",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Criminal comum",
+     "processos": 450
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 614
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": 13
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Outra",
+     "processos": 24
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 284
+    },
+    {
+     "a": "Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor",
+     "b": "Vara única",
+     "processos": 91
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Criminal comum",
+     "processos": 456
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 622
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": 13
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Outra",
+     "processos": 25
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 280
+    },
+    {
+     "a": "Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação",
+     "b": "Vara única",
+     "processos": 91
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Criminal comum",
+     "processos": 237
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 422
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": 13
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Outra",
+     "processos": 15
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 159
+    },
+    {
+     "a": "Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado",
+     "b": "Vara única",
+     "processos": 55
+    },
+    {
+     "a": "Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor",
+     "b": "Criminal comum",
+     "processos": 11
+    },
+    {
+     "a": "Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 41
+    },
+    {
+     "a": "Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 7
+    },
+    {
+     "a": "Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restituição de bens indevidamente subtraídos pelo agressor a ofendida",
+     "b": "Criminal comum",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restituição de bens indevidamente subtraídos pelo agressor a ofendida",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restituição de bens indevidamente subtraídos pelo agressor a ofendida",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restituição de bens indevidamente subtraídos pelo agressor a ofendida",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restrição ou suspensão das visitas do agressor",
+     "b": "Criminal comum",
+     "processos": 6
+    },
+    {
+     "a": "Restrição ou suspensão das visitas do agressor",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 19
+    },
+    {
+     "a": "Restrição ou suspensão das visitas do agressor",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 6
+    },
+    {
+     "a": "Restrição ou suspensão das visitas do agressor",
+     "b": "Vara única",
+     "processos": "n<5"
+    },
+    {
+     "a": "Solicita a requerente a guarda do(s) filho(s)",
+     "b": "Criminal comum",
+     "processos": "n<5"
+    },
+    {
+     "a": "Solicita a requerente a guarda do(s) filho(s)",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 5
+    },
+    {
+     "a": "Solicita a requerente a guarda do(s) filho(s)",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    },
+    {
+     "a": "Suspensão da posse ou restrição do porte de armas; com comunicação ao órgão competente; nos termos da Lei 10.826 de 22.12.03.",
+     "b": "Criminal comum",
+     "processos": 8
+    },
+    {
+     "a": "Suspensão da posse ou restrição do porte de armas; com comunicação ao órgão competente; nos termos da Lei 10.826 de 22.12.03.",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 11
+    },
+    {
+     "a": "Suspensão da posse ou restrição do porte de armas; com comunicação ao órgão competente; nos termos da Lei 10.826 de 22.12.03.",
+     "b": "Vara de Competência Cumulativa",
+     "processos": "n<5"
+    }
+   ]
+  },
+  {
+   "linhas": 123,
+   "colunas": 117,
+   "celulas": [
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Criminal comum",
+     "processos": 137
+    },
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 223
+    },
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Outra",
+     "processos": 5
+    },
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 92
+    },
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "Vara única",
+     "processos": 41
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Criminal comum",
+     "processos": 328
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 404
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Juizado Especial Criminal (JECRIM)",
+     "processos": 9
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Outra",
+     "processos": 20
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 195
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "Vara única",
+     "processos": 50
+    },
+    {
+     "a": "Encaminhou para setor técnico",
+     "b": "Criminal comum",
+     "processos": "n<5"
+    },
+    {
+     "a": "Encaminhou para setor técnico",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 6
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "Criminal comum",
+     "processos": 75
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "Especializada de Violência Doméstica e Familiar contra a Mulher",
+     "processos": 155
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "Outra",
+     "processos": 5
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "Vara de Competência Cumulativa",
+     "processos": 39
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "Vara única",
+     "processos": 9
+    }
+   ]
+  },
+  {
+   "linhas": 154,
+   "colunas": 82,
+   "celulas": [
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "(fora das opções)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Não",
+     "processos": 44
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Não informado",
+     "processos": 26
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Sim (guarda)",
+     "processos": 15
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Sim (não especificado)",
+     "processos": 25
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Sim (pensão alimentícia)",
+     "processos": 12
+    },
+    {
+     "a": "Guarda do(s) filho(s)",
+     "b": "Sim (visitas)",
+     "processos": 13
+    },
+    {
+     "a": "Não",
+     "b": "(fora das opções)",
+     "processos": 6
+    },
+    {
+     "a": "Não",
+     "b": "Não",
+     "processos": 507
+    },
+    {
+     "a": "Não",
+     "b": "Não informado",
+     "processos": 290
+    },
+    {
+     "a": "Não",
+     "b": "Sim (guarda)",
+     "processos": 43
+    },
+    {
+     "a": "Não",
+     "b": "Sim (não especificado)",
+     "processos": 152
+    },
+    {
+     "a": "Não",
+     "b": "Sim (pensão alimentícia)",
+     "processos": 61
+    },
+    {
+     "a": "Não",
+     "b": "Sim (visitas)",
+     "processos": 47
+    },
+    {
+     "a": "Não informado",
+     "b": "(fora das opções)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não informado",
+     "b": "Não",
+     "processos": 38
+    },
+    {
+     "a": "Não informado",
+     "b": "Não informado",
+     "processos": 26
+    },
+    {
+     "a": "Não informado",
+     "b": "Sim (guarda)",
+     "processos": 10
+    },
+    {
+     "a": "Não informado",
+     "b": "Sim (não especificado)",
+     "processos": 5
+    },
+    {
+     "a": "Não informado",
+     "b": "Sim (pensão alimentícia)",
+     "processos": 10
+    },
+    {
+     "a": "Não informado",
+     "b": "Sim (visitas)",
+     "processos": 7
+    },
+    {
+     "a": "Outros",
+     "b": "Não",
+     "processos": 30
+    },
+    {
+     "a": "Outros",
+     "b": "Não informado",
+     "processos": 25
+    },
+    {
+     "a": "Outros",
+     "b": "Sim (guarda)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Outros",
+     "b": "Sim (não especificado)",
+     "processos": 7
+    },
+    {
+     "a": "Outros",
+     "b": "Sim (pensão alimentícia)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Outros",
+     "b": "Sim (visitas)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Prestação de alimentos para a vítima",
+     "b": "Não",
+     "processos": 10
+    },
+    {
+     "a": "Prestação de alimentos para a vítima",
+     "b": "Não informado",
+     "processos": 5
+    },
+    {
+     "a": "Prestação de alimentos para a vítima",
+     "b": "Sim (pensão alimentícia)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "(fora das opções)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Não",
+     "processos": 34
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Não informado",
+     "processos": 19
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Sim (guarda)",
+     "processos": 6
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Sim (não especificado)",
+     "processos": 20
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Sim (pensão alimentícia)",
+     "processos": 15
+    },
+    {
+     "a": "Prestação de alimentos para filho(s)",
+     "b": "Sim (visitas)",
+     "processos": 12
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "(fora das opções)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Não",
+     "processos": 76
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Não informado",
+     "processos": 43
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Sim (guarda)",
+     "processos": 19
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Sim (não especificado)",
+     "processos": 21
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Sim (pensão alimentícia)",
+     "processos": 15
+    },
+    {
+     "a": "Restrição ou suspensão de visitas",
+     "b": "Sim (visitas)",
+     "processos": 23
+    }
+   ]
+  },
+  {
+   "linhas": 31,
+   "colunas": 53,
+   "celulas": [
+    {
+     "a": "Adolescente (12–17 anos)",
+     "b": "Adolescente (12–17 anos)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Adolescente (12–17 anos)",
+     "b": "Adulta (18–59 anos)",
+     "processos": 51
+    },
+    {
+     "a": "Adolescente (12–17 anos)",
+     "b": "Idosa (60 anos ou mais)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Adulta (18–59 anos)",
+     "b": "Adolescente (12–17 anos)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Adulta (18–59 anos)",
+     "b": "Adulta (18–59 anos)",
+     "processos": 1650
+    },
+    {
+     "a": "Adulta (18–59 anos)",
+     "b": "Idosa (60 anos ou mais)",
+     "processos": 52
+    },
+    {
+     "a": "Adulta (18–59 anos)",
+     "b": "Não informado",
+     "processos": 28
+    },
+    {
+     "a": "Criança (0–11 anos)",
+     "b": "Adolescente (12–17 anos)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Criança (0–11 anos)",
+     "b": "Adulta (18–59 anos)",
+     "processos": 13
+    },
+    {
+     "a": "Criança (0–11 anos)",
+     "b": "Idosa (60 anos ou mais)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Criança (0–11 anos)",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Idosa (60 anos ou mais)",
+     "b": "(fora das opções)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Idosa (60 anos ou mais)",
+     "b": "Adolescente (12–17 anos)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Idosa (60 anos ou mais)",
+     "b": "Adulta (18–59 anos)",
+     "processos": 88
+    },
+    {
+     "a": "Idosa (60 anos ou mais)",
+     "b": "Idosa (60 anos ou mais)",
+     "processos": 30
+    },
+    {
+     "a": "Idosa (60 anos ou mais)",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não informado",
+     "b": "Adulta (18–59 anos)",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não informado",
+     "b": "Não informado",
+     "processos": "n<5"
+    }
+   ]
+  },
+  {
+   "linhas": 34,
+   "colunas": 56,
+   "celulas": [
+    {
+     "a": "Amarela",
+     "b": "Branca",
+     "processos": 5
+    },
+    {
+     "a": "Amarela",
+     "b": "Parda",
+     "processos": "n<5"
+    },
+    {
+     "a": "Amarela",
+     "b": "Preta",
+     "processos": "n<5"
+    },
+    {
+     "a": "Branca",
+     "b": "Albina",
+     "processos": "n<5"
+    },
+    {
+     "a": "Branca",
+     "b": "Amarela",
+     "processos": "n<5"
+    },
+    {
+     "a": "Branca",
+     "b": "Branca",
+     "processos": 556
+    },
+    {
+     "a": "Branca",
+     "b": "Não informado",
+     "processos": 115
+    },
+    {
+     "a": "Branca",
+     "b": "Parda",
+     "processos": 290
+    },
+    {
+     "a": "Branca",
+     "b": "Preta",
+     "processos": 38
+    },
+    {
+     "a": "Indígena",
+     "b": "Indígena",
+     "processos": "n<5"
+    },
+    {
+     "a": "Indígena",
+     "b": "Não informado",
+     "processos": "n<5"
+    },
+    {
+     "a": "Indígena",
+     "b": "Parda",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não informado",
+     "b": "Amarela",
+     "processos": "n<5"
+    },
+    {
+     "a": "Não informado",
+     "b": "Branca",
+     "processos": 10
+    },
+    {
+     "a": "Não informado",
+     "b": "Não informado",
+     "processos": 51
+    },
+    {
+     "a": "Não informado",
+     "b": "Parda",
+     "processos": 16
+    },
+    {
+     "a": "Não informado",
+     "b": "Preta",
+     "processos": "n<5"
+    },
+    {
+     "a": "Parda",
+     "b": "Amarela",
+     "processos": "n<5"
+    },
+    {
+     "a": "Parda",
+     "b": "Branca",
+     "processos": 276
+    },
+    {
+     "a": "Parda",
+     "b": "Não informado",
+     "processos": 65
+    },
+    {
+     "a": "Parda",
+     "b": "Parda",
+     "processos": 295
+    },
+    {
+     "a": "Parda",
+     "b": "Preta",
+     "processos": 49
+    },
+    {
+     "a": "Preta",
+     "b": "Amarela",
+     "processos": "n<5"
+    },
+    {
+     "a": "Preta",
+     "b": "Branca",
+     "processos": 42
+    },
+    {
+     "a": "Preta",
+     "b": "Não informado",
+     "processos": 16
+    },
+    {
+     "a": "Preta",
+     "b": "Parda",
+     "processos": 62
+    },
+    {
+     "a": "Preta",
+     "b": "Preta",
+     "processos": 26
+    }
+   ]
+  },
+  {
+   "linhas": 73,
+   "colunas": 75,
+   "celulas": [
+    {
+     "a": "Romântico/sexual",
+     "b": "Heteroafetivo",
+     "processos": 1579
+    },
+    {
+     "a": "Romântico/sexual",
+     "b": "Homoafetivo",
+     "processos": 18
+    }
+   ]
+  },
+  {
+   "linhas": 123,
+   "colunas": 124,
+   "celulas": [
+    {
+     "a": "Deferiu as MPUs solicitadas",
+     "b": "preenchido",
+     "processos": 512
+    },
+    {
+     "a": "Deferiu parcialmente as MPUs solicitas",
+     "b": "preenchido",
+     "processos": 1022
+    },
+    {
+     "a": "Encaminhou para setor técnico",
+     "b": "nao_se_aplica",
+     "processos": "n<5"
+    },
+    {
+     "a": "Encaminhou para setor técnico",
+     "b": "preenchido",
+     "processos": 7
+    },
+    {
+     "a": "Indeferiu o pedido",
+     "b": "preenchido",
+     "processos": 289
+    }
+   ]
+  }
+ ],
+ "interesses": {
+  "processos_no_escopo": 1929,
+  "familia_q154_ou_q157": [
+   {
+    "criminal": "não",
+    "familia": "não",
+    "processos": 698
+   },
+   {
+    "criminal": "não",
+    "familia": "sim",
+    "processos": 303
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "não",
+    "processos": 6
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "sem registro",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "sim",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sim",
+    "familia": "não",
+    "processos": 518
+   },
+   {
+    "criminal": "sim",
+    "familia": "sim",
+    "processos": 401
+   }
+  ],
+  "familia_so_q157": [
+   {
+    "criminal": "não",
+    "familia": "não",
+    "processos": 749
+   },
+   {
+    "criminal": "não",
+    "familia": "sim",
+    "processos": 252
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "não",
+    "processos": 6
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "sem registro",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "sim",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sim",
+    "familia": "não",
+    "processos": 633
+   },
+   {
+    "criminal": "sim",
+    "familia": "sim",
+    "processos": 286
+   }
+  ],
+  "familia_so_q154": [
+   {
+    "criminal": "não",
+    "familia": "não",
+    "processos": 800
+   },
+   {
+    "criminal": "não",
+    "familia": "sem registro",
+    "processos": 99
+   },
+   {
+    "criminal": "não",
+    "familia": "sim",
+    "processos": 102
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "não",
+    "processos": 7
+   },
+   {
+    "criminal": "sem registro",
+    "familia": "sem registro",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sim",
+    "familia": "não",
+    "processos": 703
+   },
+   {
+    "criminal": "sim",
+    "familia": "sem registro",
+    "processos": "n<5"
+   },
+   {
+    "criminal": "sim",
+    "familia": "sim",
+    "processos": 214
+   }
+  ]
+ },
+ "mpu_familia": {
+  "total": {
+   "processos": 1929,
+   "pedido": 316,
+   "deferido": 1534,
+   "pedido_deferido": 257,
+   "medida_familia": 43,
+   "pedido_com_medida_familia": 17
+  },
+  "decisao_entre_pedidos": {
+   "Deferiu parcialmente as MPUs solicitas": 247,
+   "Indeferiu o pedido": 57,
+   "Encaminhou para setor técnico": "n<5",
+   "Deferiu as MPUs solicitadas": 10
+  },
+  "por_vara": {
+   "Especializada de Violência Doméstica e Familiar contra a Mulher": {
+    "processos": 838,
+    "pedido": 135,
+    "deferido": 627,
+    "pedido_deferido": 102,
+    "medida_familia": 23,
+    "pedido_com_medida_familia": 5
+   },
+   "Criminal comum": {
+    "processos": 559,
+    "pedido": 72,
+    "deferido": 465,
+    "pedido_deferido": 61,
+    "medida_familia": 7,
+    "pedido_com_medida_familia": "n<5"
+   },
+   "Vara de Competência Cumulativa": {
+    "processos": 344,
+    "pedido": 72,
+    "deferido": 287,
+    "pedido_deferido": 62,
+    "medida_familia": 10,
+    "pedido_com_medida_familia": 9
+   },
+   "Vara única": {
+    "processos": 109,
+    "pedido": 25,
+    "deferido": 91,
+    "pedido_deferido": 22,
+    "medida_familia": "n<5",
+    "pedido_com_medida_familia": "n<5"
+   },
+   "Outra": {
+    "processos": 31,
+    "pedido": 5,
+    "deferido": 25,
+    "pedido_deferido": "n<5",
+    "medida_familia": "n<5",
+    "pedido_com_medida_familia": "n<5"
+   },
+   "Juizado Especial Criminal (JECRIM)": {
+    "processos": 15,
+    "pedido": "n<5",
+    "deferido": 13,
+    "pedido_deferido": "n<5",
+    "medida_familia": "n<5",
+    "pedido_com_medida_familia": "n<5"
+   },
+   "(sem vara)": {
+    "processos": 32,
+    "pedido": 5,
+    "deferido": 25,
+    "pedido_deferido": "n<5",
+    "medida_familia": "n<5",
+    "pedido_com_medida_familia": "n<5"
+   },
+   "Não informado": {
+    "processos": "n<5",
+    "pedido": "n<5",
+    "deferido": "n<5",
+    "pedido_deferido": "n<5",
+    "medida_familia": "n<5",
+    "pedido_com_medida_familia": "n<5"
+   }
+  }
+ }
+}

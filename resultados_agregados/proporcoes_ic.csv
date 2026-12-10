@@ -1,0 +1,133 @@
+q,pergunta,valor,n,base,pct,ic95_inf,ic95_sup
+31,Q31 faixa etária (vítima),Adulta (18–59 anos),1731,1926,89.9,88.4,91.1
+31,Q31 faixa etária (vítima),Idosa (60 anos ou mais),123,1926,6.4,5.4,7.6
+31,Q31 faixa etária (vítima),Adolescente (12–17 anos),56,1926,2.9,2.2,3.8
+31,Q31 faixa etária (vítima),Criança (0–11 anos),16,1926,0.8,0.5,1.3
+32,Q32 nacionalidade (vítima),Brasil,1904,1929,98.7,98.1,99.1
+32,Q32 nacionalidade (vítima),Outro,18,1929,0.9,0.6,1.5
+32,Q32 nacionalidade (vítima),Não informado,7,1929,0.4,0.2,0.7
+34,Q34 raça/cor (vítima),Branca,1002,1929,51.9,49.7,54.2
+34,Q34 raça/cor (vítima),Parda,686,1929,35.6,33.5,37.7
+34,Q34 raça/cor (vítima),Preta,147,1929,7.6,6.5,8.9
+34,Q34 raça/cor (vítima),Não informado,80,1929,4.1,3.3,5.1
+34,Q34 raça/cor (vítima),Amarela,10,1929,0.5,0.3,1
+35,Q35 moradia (vítima),Não informado,600,1929,31.1,29.1,33.2
+35,Q35 moradia (vítima),Alugada,547,1929,28.4,26.4,30.4
+35,Q35 moradia (vítima),Própria,540,1929,28,26,30
+35,Q35 moradia (vítima),Está/esteve abrigada,203,1929,10.5,9.2,12
+35,Q35 moradia (vítima),De favor,174,1929,9,7.8,10.4
+35,Q35 moradia (vítima),Outras formas de ocupação,31,1929,1.6,1.1,2.3
+35,Q35 moradia (vítima),Outro,22,1929,1.1,0.8,1.7
+41,Q41 escolaridade (vítima),2º Grau completo,592,1929,30.7,28.7,32.8
+41,Q41 escolaridade (vítima),Não informado,529,1929,27.4,25.5,29.5
+41,Q41 escolaridade (vítima),Superior completo,227,1929,11.8,10.4,13.3
+41,Q41 escolaridade (vítima),1º Grau incompleto,189,1929,9.8,8.5,11.2
+41,Q41 escolaridade (vítima),2º grau incompleto,150,1929,7.8,6.7,9.1
+41,Q41 escolaridade (vítima),Superior incompleto,117,1929,6.1,5.1,7.2
+41,Q41 escolaridade (vítima),1º Grau completo,111,1929,5.8,4.8,6.9
+41,Q41 escolaridade (vítima),Analfabeto,11,1929,0.6,0.3,1
+44,Q44 orientação sexual (vítima),Heteronormativo (implícito),1898,1928,98.4,97.8,98.9
+44,Q44 orientação sexual (vítima),Queer,27,1928,1.4,1,2
+45,Q45 expressão de gênero (vítima),Feminino,1928,1929,99.9,99.7,100
+46,Q46 pessoa trans (vítima),Não,1928,1929,99.9,99.7,100
+47,Q47 deficiência (vítima),Não,1184,1929,61.4,59.2,63.5
+47,Q47 deficiência (vítima),Não informado,584,1929,30.3,28.3,32.4
+47,Q47 deficiência (vítima),Sim (física),67,1929,3.5,2.7,4.4
+47,Q47 deficiência (vítima),Sim (mental),61,1929,3.2,2.5,4
+47,Q47 deficiência (vítima),Sim (não especificada),46,1929,2.4,1.8,3.2
+53,Q53 faixa etária (autor),Adulta (18–59 anos),1803,1929,93.5,92.3,94.5
+53,Q53 faixa etária (autor),Idosa (60 anos ou mais),86,1929,4.5,3.6,5.5
+53,Q53 faixa etária (autor),Não informado,33,1929,1.7,1.2,2.4
+53,Q53 faixa etária (autor),Adolescente (12–17 anos),6,1929,0.3,0.1,0.7
+54,Q54 nacionalidade (autor),Brasil,1885,1929,97.7,97,98.3
+54,Q54 nacionalidade (autor),Outro,34,1929,1.8,1.3,2.5
+54,Q54 nacionalidade (autor),Não informado,10,1929,0.5,0.3,1
+56,Q56 raça/cor (autor),Branca,889,1929,46.1,43.9,48.3
+56,Q56 raça/cor (autor),Parda,669,1929,34.7,32.6,36.8
+56,Q56 raça/cor (autor),Não informado,248,1929,12.9,11.4,14.4
+56,Q56 raça/cor (autor),Preta,116,1929,6,5,7.2
+57,Q57 moradia (autor),Não informado,1410,1929,73.1,71.1,75
+57,Q57 moradia (autor),Alugada,227,1929,11.8,10.4,13.3
+57,Q57 moradia (autor),Própria,179,1929,9.3,8.1,10.7
+57,Q57 moradia (autor),De favor,70,1929,3.6,2.9,4.6
+57,Q57 moradia (autor),Outras formas de ocupação,39,1929,2,1.5,2.8
+57,Q57 moradia (autor),Outro,18,1929,0.9,0.6,1.5
+57,Q57 moradia (autor),Assentado (MST/favela/etc),9,1929,0.5,0.2,0.9
+61,Q61 escolaridade (autor),Não informado,637,1929,33,31,35.2
+61,Q61 escolaridade (autor),2º Grau completo,579,1929,30,28,32.1
+61,Q61 escolaridade (autor),1º Grau incompleto,247,1929,12.8,11.4,14.4
+61,Q61 escolaridade (autor),1º Grau completo,151,1929,7.8,6.7,9.1
+61,Q61 escolaridade (autor),2º grau incompleto,131,1929,6.8,5.8,8
+61,Q61 escolaridade (autor),Superior completo,129,1929,6.7,5.7,7.9
+61,Q61 escolaridade (autor),Superior incompleto,35,1929,1.8,1.3,2.5
+61,Q61 escolaridade (autor),Analfabeto,18,1929,0.9,0.6,1.5
+62,Q62 orientação sexual (autor),Heteronormativo (implícito),1882,1925,97.8,97,98.3
+62,Q62 orientação sexual (autor),Queer,22,1925,1.1,0.8,1.7
+62,Q62 orientação sexual (autor),Não informado,18,1925,0.9,0.6,1.5
+63,Q63 expressão de gênero (autor),Masculino,1852,1929,96,95,96.8
+63,Q63 expressão de gênero (autor),Feminino,77,1929,4,3.2,5
+64,Q64 pessoa trans (autor),Não,1913,1929,99.2,98.7,99.5
+64,Q64 pessoa trans (autor),Sim,16,1929,0.8,0.5,1.3
+65,Q65 dificuldade financeira (autor),Não,683,1929,35.4,33.3,37.6
+65,Q65 dificuldade financeira (autor),Não informado,566,1929,29.3,27.4,31.4
+65,Q65 dificuldade financeira (autor),Sim (desempregado),376,1929,19.5,17.8,21.3
+65,Q65 dificuldade financeira (autor),Sim (sem mais informações),263,1929,13.6,12.2,15.2
+65,Q65 dificuldade financeira (autor),Sim (dificuldade financeira),78,1929,4,3.3,5
+65,Q65 dificuldade financeira (autor),Sim (dificuldade de se manter no emprego),15,1929,0.8,0.5,1.3
+73,Q73 vínculo,Romântico/sexual,1597,1929,82.8,81,84.4
+73,Q73 vínculo,Parentesco,315,1929,16.3,14.7,18
+73,Q73 vínculo,Sem relação íntima de afeto e que não se aplica a nenhuma anterior,10,1929,0.5,0.3,1
+75,Q75 tipo de relacionamento,Heteroafetivo,1579,1597,98.9,98.2,99.3
+75,Q75 tipo de relacionamento,Homoafetivo,18,1597,1.1,0.7,1.8
+82,Q82 conflito prévio,Não,652,1417,46,43.4,48.6
+82,Q82 conflito prévio,Não informado,382,1417,27,24.7,29.3
+82,Q82 conflito prévio,Sim (não especificado),193,1417,13.6,11.9,15.5
+82,Q82 conflito prévio,Sim (pensão alimentícia),93,1417,6.6,5.4,8
+82,Q82 conflito prévio,Sim (visitas),78,1417,5.5,4.4,6.8
+82,Q82 conflito prévio,Sim (guarda),77,1417,5.4,4.4,6.7
+82,Q82 conflito prévio,(fora das opções),12,1417,0.8,0.5,1.5
+117,Q117 vara,Especializada de Violência Doméstica e Familiar contra a Mulher,838,1896,44.2,42,46.4
+117,Q117 vara,Criminal comum,559,1896,29.5,27.5,31.6
+117,Q117 vara,Vara de Competência Cumulativa,344,1896,18.1,16.5,19.9
+117,Q117 vara,Vara única,109,1896,5.7,4.8,6.9
+117,Q117 vara,Outra,31,1896,1.6,1.2,2.3
+117,Q117 vara,Juizado Especial Criminal (JECRIM),15,1896,0.8,0.5,1.3
+123,Q123 decisão,Deferiu parcialmente as MPUs solicitas,1022,1831,55.8,53.5,58.1
+123,Q123 decisão,Deferiu as MPUs solicitadas,512,1831,28,26,30.1
+123,Q123 decisão,Indeferiu o pedido,289,1831,15.8,14.2,17.5
+123,Q123 decisão,Encaminhou para setor técnico,8,1831,0.4,0.2,0.9
+134,Q134 medidas concedidas,Proibição de contato com a ofendida; seus familiares e testemunhas; por qualquer meio de comunicação,1513,1533,98.7,98,99.2
+134,Q134 medidas concedidas,Proibição de aproximação do agressor da ofendida; de seus familiares e das testemunhas; fixando o limite mínimo de distância entre estes e o agressor,1501,1533,97.9,97.1,98.5
+134,Q134 medidas concedidas,Proibição do agressor de frequentar lugares a fim de preservar a integridade física e psicológica da ofendida; dentre os quais o local de trabalho da vítima; sito ao local acima declinado,917,1533,59.8,57.3,62.2
+134,Q134 medidas concedidas,Afastamento do agressor do lar/domicilio ou local de convivência com a ofendida,450,1533,29.4,27.1,31.7
+134,Q134 medidas concedidas,Encaminhamento da ofendida e seus dependentes a programa oficial ou comunitário de proteção ou atendimento,85,1533,5.5,4.5,6.8
+134,Q134 medidas concedidas,Comparecimento do agressor a programas de recuperação e reeducação,77,1533,5,4,6.2
+134,Q134 medidas concedidas,Recondução da ofendida ao respectivo domicilio; após o afastamento do agressor,62,1533,4,3.2,5.2
+134,Q134 medidas concedidas,Outra,51,1533,3.3,2.5,4.3
+134,Q134 medidas concedidas,Acompanhamento psicossocial do agressor; por meio de atendimento individual,45,1533,2.9,2.2,3.9
+134,Q134 medidas concedidas,Restrição ou suspensão das visitas do agressor,33,1533,2.2,1.5,3
+134,Q134 medidas concedidas,Suspensão da posse ou restrição do porte de armas; com comunicação ao órgão competente; nos termos da Lei 10.826 de 22.12.03.,22,1533,1.4,0.9,2.2
+134,Q134 medidas concedidas,Restituição de bens indevidamente subtraídos pelo agressor a ofendida,8,1533,0.5,0.3,1
+134,Q134 medidas concedidas,Determinar a separação de corpos,7,1533,0.5,0.2,0.9
+134,Q134 medidas concedidas,Solicita a requerente a guarda do(s) filho(s),7,1533,0.5,0.2,0.9
+134,Q134 medidas concedidas,Determinação de prestação de alimentos provisionais ou provisórios,5,1533,0.3,0.1,0.8
+151,Q151 representação,Não,1001,1927,51.9,49.7,54.2
+151,Q151 representação,Sim,919,1927,47.7,45.5,49.9
+151,Q151 representação,(fora das opções),7,1927,0.4,0.2,0.7
+154,Q154 pedido de família,Não,1510,1927,78.4,76.5,80.1
+154,Q154 pedido de família,Restrição ou suspensão de visitas,216,1927,11.2,9.9,12.7
+154,Q154 pedido de família,Guarda do(s) filho(s),130,1927,6.7,5.7,8
+154,Q154 pedido de família,Não informado,108,1927,5.6,4.7,6.7
+154,Q154 pedido de família,Prestação de alimentos para filho(s),98,1927,5.1,4.2,6.2
+154,Q154 pedido de família,Outros,85,1927,4.4,3.6,5.4
+154,Q154 pedido de família,Prestação de alimentos para a vítima,19,1927,1,0.6,1.5
+156,Q156 ação de separação,Não,1750,1927,90.8,89.4,92
+156,Q156 ação de separação,Sim,172,1927,8.9,7.7,10.3
+156,Q156 ação de separação,(fora das opções),5,1927,0.3,0.1,0.6
+157,Q157 interesse em família,Não,1388,1927,72,70,74
+157,Q157 interesse em família,Divórcio,260,1927,13.5,12,15.1
+157,Q157 interesse em família,Guarda,195,1927,10.1,8.9,11.5
+157,Q157 interesse em família,Prestação de alimentos para filho(s),176,1927,9.1,7.9,10.5
+157,Q157 interesse em família,Visita,166,1927,8.6,7.4,10
+157,Q157 interesse em família,Outros,55,1927,2.9,2.2,3.7
+157,Q157 interesse em família,Prestação de alimentos para a vítima,7,1927,0.4,0.2,0.7

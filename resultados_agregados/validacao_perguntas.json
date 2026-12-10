@@ -1,0 +1,934 @@
+{
+ "aceite_gpt6luna_v3": {
+  "53": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 0.9859154929577465,
+    "kappa": 0.941515650741351,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.8360655737704917,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "54": {
+   "train": {
+    "n_pares": 108,
+    "acuracia": 0.8888888888888888,
+    "kappa": 0.2313167259786476,
+    "acuracia_referencia": 0.907,
+    "n_referencia": 108
+   },
+   "test": {
+    "n_pares": 27,
+    "acuracia": 0.8148148148148148,
+    "kappa": 0.0,
+    "acuracia_referencia": 0.889,
+    "n_referencia": 27
+   }
+  },
+  "56": {
+   "train": {
+    "n_pares": 65,
+    "acuracia": 0.9846153846153847,
+    "kappa": 0.9767774205073241,
+    "acuracia_referencia": 0.969,
+    "n_referencia": 65
+   },
+   "test": {
+    "n_pares": 19,
+    "acuracia": 0.8947368421052632,
+    "kappa": 0.8416666666666667,
+    "acuracia_referencia": 0.895,
+    "n_referencia": 19
+   }
+  },
+  "57": {
+   "train": {
+    "n_pares": 62,
+    "acuracia": 0.8306451612903226,
+    "kappa": null,
+    "acuracia_referencia": 0.839,
+    "n_referencia": 62
+   },
+   "test": {
+    "n_pares": 15,
+    "acuracia": 0.9333333333333333,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 15
+   }
+  },
+  "61": {
+   "train": {
+    "n_pares": 65,
+    "acuracia": 0.9538461538461539,
+    "kappa": 0.9314104818853326,
+    "acuracia_referencia": 0.908,
+    "n_referencia": 65
+   },
+   "test": {
+    "n_pares": 16,
+    "acuracia": 0.875,
+    "kappa": 0.8160919540229885,
+    "acuracia_referencia": 0.875,
+    "n_referencia": 16
+   }
+  },
+  "62": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 0.9863013698630136,
+    "kappa": 0.7943661971830979,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 74
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "63": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 73
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "64": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 0.9863013698630136,
+    "kappa": 0.0,
+    "acuracia_referencia": 0.918,
+    "n_referencia": 73
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 0.905,
+    "n_referencia": 21
+   }
+  },
+  "65": {
+   "train": {
+    "n_pares": 55,
+    "acuracia": 0.8727272727272727,
+    "kappa": null,
+    "acuracia_referencia": 0.864,
+    "n_referencia": 55
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 0.9411764705882353,
+    "kappa": null,
+    "acuracia_referencia": 0.941,
+    "n_referencia": 17
+   }
+  },
+  "73": {
+   "train": {
+    "n_pares": 69,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 69
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "75": {
+   "train": {
+    "n_pares": 60,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 59
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 18
+   }
+  },
+  "82": {
+   "train": {
+    "n_pares": 33,
+    "acuracia": 0.8484848484848485,
+    "kappa": 0.7826086956521738,
+    "acuracia_referencia": 0.818,
+    "n_referencia": 33
+   },
+   "test": {
+    "n_pares": 11,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 11
+   }
+  },
+  "117": {
+   "train": {
+    "n_pares": 75,
+    "acuracia": 0.96,
+    "kappa": 0.9407582938388626,
+    "acuracia_referencia": 0.96,
+    "n_referencia": 75
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.9159663865546218,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "5": {
+   "train": {
+    "n_pares": 96,
+    "acuracia": 0.9270833333333334,
+    "kappa": 0.9263561643835617,
+    "acuracia_referencia": 0.927,
+    "n_referencia": 96
+   },
+   "test": {
+    "n_pares": 29,
+    "acuracia": 0.9655172413793104,
+    "kappa": 0.964329643296433,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 29
+   }
+  },
+  "31": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "32": {
+   "train": {
+    "n_pares": 104,
+    "acuracia": 0.9134615384615384,
+    "kappa": 0.2919818456883507,
+    "acuracia_referencia": 0.942,
+    "n_referencia": 104
+   },
+   "test": {
+    "n_pares": 28,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 28
+   }
+  },
+  "34": {
+   "train": {
+    "n_pares": 67,
+    "acuracia": 0.9701492537313433,
+    "kappa": 0.947119179163378,
+    "acuracia_referencia": 0.985,
+    "n_referencia": 67
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 18
+   }
+  },
+  "35": {
+   "train": {
+    "n_pares": 61,
+    "acuracia": 0.8306010928961748,
+    "kappa": null,
+    "acuracia_referencia": 0.809,
+    "n_referencia": 61
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.8888888888888888,
+    "kappa": null,
+    "acuracia_referencia": 0.889,
+    "n_referencia": 18
+   }
+  },
+  "41": {
+   "train": {
+    "n_pares": 68,
+    "acuracia": 0.9705882352941176,
+    "kappa": 0.9616036137775268,
+    "acuracia_referencia": 0.971,
+    "n_referencia": 68
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.9326599326599326,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "44": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "45": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "46": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "47": {
+   "train": {
+    "n_pares": 57,
+    "acuracia": 0.9473684210526315,
+    "kappa": null,
+    "acuracia_referencia": 0.947,
+    "n_referencia": 57
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 17
+   }
+  },
+  "123": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 0.7808219178082192,
+    "kappa": 0.6372670807453417,
+    "acuracia_referencia": 0.827,
+    "n_referencia": 75
+   },
+   "test": {
+    "n_pares": 19,
+    "acuracia": 0.8421052631578947,
+    "kappa": 0.7178217821782177,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "134": {
+   "train": {
+    "n_pares": 58,
+    "acuracia": 0.9103858784893267,
+    "kappa": null,
+    "acuracia_referencia": 0.816,
+    "n_referencia": 55
+   },
+   "test": {
+    "n_pares": 14,
+    "acuracia": 0.9821428571428571,
+    "kappa": null,
+    "acuracia_referencia": 0.982,
+    "n_referencia": 14
+   }
+  },
+  "151": {
+   "train": {
+    "n_pares": 72,
+    "acuracia": 0.8611111111111112,
+    "kappa": 0.7207137315748643,
+    "acuracia_referencia": 0.903,
+    "n_referencia": 72
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.9444444444444444,
+    "kappa": 0.8860759493670886,
+    "acuracia_referencia": 0.944,
+    "n_referencia": 18
+   }
+  },
+  "154": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 0.9213615023474179,
+    "kappa": null,
+    "acuracia_referencia": 0.906,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.9166666666666666,
+    "kappa": null,
+    "acuracia_referencia": 0.972,
+    "n_referencia": 18
+   }
+  },
+  "156": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 0.9285714285714286,
+    "kappa": 0.6666666666666669,
+    "acuracia_referencia": 0.914,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 17
+   }
+  },
+  "157": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 0.6964285714285714,
+    "kappa": null,
+    "acuracia_referencia": 0.689,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.7222222222222222,
+    "kappa": null,
+    "acuracia_referencia": 0.778,
+    "n_referencia": 18
+   }
+  }
+ },
+ "aceite_v2": {
+  "53": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 0.9859154929577465,
+    "kappa": 0.941515650741351,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.8360655737704917,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "54": {
+   "train": {
+    "n_pares": 108,
+    "acuracia": 0.9166666666666666,
+    "kappa": 0.2915451895043726,
+    "acuracia_referencia": 0.907,
+    "n_referencia": 108
+   },
+   "test": {
+    "n_pares": 27,
+    "acuracia": 0.8518518518518519,
+    "kappa": 0.0,
+    "acuracia_referencia": 0.889,
+    "n_referencia": 27
+   }
+  },
+  "56": {
+   "train": {
+    "n_pares": 65,
+    "acuracia": 0.9692307692307692,
+    "kappa": 0.9538679914833215,
+    "acuracia_referencia": 0.969,
+    "n_referencia": 65
+   },
+   "test": {
+    "n_pares": 19,
+    "acuracia": 0.9473684210526315,
+    "kappa": 0.9201680672268908,
+    "acuracia_referencia": 0.895,
+    "n_referencia": 19
+   }
+  },
+  "57": {
+   "train": {
+    "n_pares": 62,
+    "acuracia": 0.8709677419354839,
+    "kappa": null,
+    "acuracia_referencia": 0.839,
+    "n_referencia": 62
+   },
+   "test": {
+    "n_pares": 15,
+    "acuracia": 0.9333333333333333,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 15
+   }
+  },
+  "61": {
+   "train": {
+    "n_pares": 65,
+    "acuracia": 0.9076923076923077,
+    "kappa": 0.8633017875920084,
+    "acuracia_referencia": 0.908,
+    "n_referencia": 65
+   },
+   "test": {
+    "n_pares": 16,
+    "acuracia": 0.875,
+    "kappa": 0.8160919540229885,
+    "acuracia_referencia": 0.875,
+    "n_referencia": 16
+   }
+  },
+  "62": {
+   "train": {
+    "n_pares": 74,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 74
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "63": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 73
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "64": {
+   "train": {
+    "n_pares": 73,
+    "acuracia": 0.9452054794520548,
+    "kappa": -0.02097902097902156,
+    "acuracia_referencia": 0.918,
+    "n_referencia": 73
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 0.9523809523809523,
+    "kappa": 0.0,
+    "acuracia_referencia": 0.905,
+    "n_referencia": 21
+   }
+  },
+  "65": {
+   "train": {
+    "n_pares": 55,
+    "acuracia": 0.8545454545454545,
+    "kappa": null,
+    "acuracia_referencia": 0.864,
+    "n_referencia": 55
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 0.8529411764705882,
+    "kappa": null,
+    "acuracia_referencia": 0.941,
+    "n_referencia": 17
+   }
+  },
+  "73": {
+   "train": {
+    "n_pares": 69,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 69
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "75": {
+   "train": {
+    "n_pares": 60,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 59
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 18
+   }
+  },
+  "82": {
+   "train": {
+    "n_pares": 31,
+    "acuracia": 0.8387096774193549,
+    "kappa": 0.7693452380952381,
+    "acuracia_referencia": 0.818,
+    "n_referencia": 33
+   },
+   "test": {
+    "n_pares": 11,
+    "acuracia": 0.9090909090909091,
+    "kappa": 0.8624999999999999,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 11
+   }
+  },
+  "117": {
+   "train": {
+    "n_pares": 74,
+    "acuracia": 0.9594594594594594,
+    "kappa": 0.9402583423035522,
+    "acuracia_referencia": 0.96,
+    "n_referencia": 75
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.9159663865546218,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "123": {
+   "train": {
+    "n_pares": 76,
+    "acuracia": 0.868421052631579,
+    "kappa": 0.7706006640507094,
+    "acuracia_referencia": 0.827,
+    "n_referencia": 75
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.9,
+    "kappa": 0.803921568627451,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "134": {
+   "train": {
+    "n_pares": 55,
+    "acuracia": 0.7762337662337663,
+    "kappa": null,
+    "acuracia_referencia": 0.816,
+    "n_referencia": 55
+   },
+   "test": {
+    "n_pares": 14,
+    "acuracia": 0.8392857142857143,
+    "kappa": null,
+    "acuracia_referencia": 0.982,
+    "n_referencia": 14
+   }
+  },
+  "151": {
+   "train": {
+    "n_pares": 72,
+    "acuracia": 0.8888888888888888,
+    "kappa": 0.7762237762237761,
+    "acuracia_referencia": 0.903,
+    "n_referencia": 72
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.9444444444444444,
+    "kappa": 0.8860759493670886,
+    "acuracia_referencia": 0.944,
+    "n_referencia": 18
+   }
+  },
+  "154": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 0.9683098591549296,
+    "kappa": null,
+    "acuracia_referencia": 0.906,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.9722222222222222,
+    "kappa": null,
+    "acuracia_referencia": 0.972,
+    "n_referencia": 18
+   }
+  },
+  "156": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 0.9142857142857143,
+    "kappa": 0.618181818181818,
+    "acuracia_referencia": 0.914,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 17
+   }
+  },
+  "157": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 0.7011904761904763,
+    "kappa": null,
+    "acuracia_referencia": 0.689,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.7222222222222222,
+    "kappa": null,
+    "acuracia_referencia": 0.778,
+    "n_referencia": 18
+   }
+  },
+  "5": {
+   "train": {
+    "n_pares": 96,
+    "acuracia": 0.9270833333333334,
+    "kappa": 0.9263400197303518,
+    "acuracia_referencia": 0.927,
+    "n_referencia": 96
+   },
+   "test": {
+    "n_pares": 29,
+    "acuracia": 0.9655172413793104,
+    "kappa": 0.964329643296433,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 29
+   }
+  },
+  "31": {
+   "train": {
+    "n_pares": 70,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 70
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "32": {
+   "train": {
+    "n_pares": 104,
+    "acuracia": 0.9326923076923077,
+    "kappa": 0.3464991023339316,
+    "acuracia_referencia": 0.942,
+    "n_referencia": 104
+   },
+   "test": {
+    "n_pares": 28,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 28
+   }
+  },
+  "34": {
+   "train": {
+    "n_pares": 67,
+    "acuracia": 0.9850746268656716,
+    "kappa": 0.9734021437078205,
+    "acuracia_referencia": 0.985,
+    "n_referencia": 67
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 18
+   }
+  },
+  "35": {
+   "train": {
+    "n_pares": 61,
+    "acuracia": 0.7704918032786885,
+    "kappa": null,
+    "acuracia_referencia": 0.809,
+    "n_referencia": 61
+   },
+   "test": {
+    "n_pares": 18,
+    "acuracia": 0.8888888888888888,
+    "kappa": null,
+    "acuracia_referencia": 0.889,
+    "n_referencia": 18
+   }
+  },
+  "41": {
+   "train": {
+    "n_pares": 68,
+    "acuracia": 0.9558823529411765,
+    "kappa": 0.9427448779118722,
+    "acuracia_referencia": 0.971,
+    "n_referencia": 68
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 0.95,
+    "kappa": 0.9326599326599326,
+    "acuracia_referencia": 0.95,
+    "n_referencia": 20
+   }
+  },
+  "44": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 0.9859154929577465,
+    "kappa": 0.6602870813397136,
+    "acuracia_referencia": 0.986,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "45": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 21,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 21
+   }
+  },
+  "46": {
+   "train": {
+    "n_pares": 71,
+    "acuracia": 1.0,
+    "kappa": 1.0,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 71
+   },
+   "test": {
+    "n_pares": 20,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 20
+   }
+  },
+  "47": {
+   "train": {
+    "n_pares": 57,
+    "acuracia": 0.9298245614035088,
+    "kappa": null,
+    "acuracia_referencia": 0.947,
+    "n_referencia": 57
+   },
+   "test": {
+    "n_pares": 17,
+    "acuracia": 1.0,
+    "kappa": null,
+    "acuracia_referencia": 1.0,
+    "n_referencia": 17
+   }
+  }
+ }
+}
