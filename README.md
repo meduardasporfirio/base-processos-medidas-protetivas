@@ -43,8 +43,7 @@ A etapa que lê as respostas individuais (que produz a tabulação) depende do a
 
 Dados agregados de 29/11/2026 (amostra aleatória de 2025 completa, 1.929 processos no escopo).
 
-## Pendências para preencher pela pesquisadora
+## Informações complementares
 
-- Contato institucional para pedidos de acesso.
-- Licença de uso dos materiais deste repositório.
-- Número do parecer de ética ou justificativa da dispensa, se aplicável.
+- Para dúvidas, solicitações de informações ou pedidos de acesso aos materiais disponibilizados neste repositório, entre em contato pelo e-mail: maria.porfirio@usp.br
+- Os resultados da pesquisa aqui apresentados integram projeto maior desenvolvido pela FDRP/USP em parceria com o MPSP (Termo de cooperação técnica MPSP n° 32/2025)
